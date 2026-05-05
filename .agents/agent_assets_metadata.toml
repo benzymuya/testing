@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "hPrPWgrvwhTX-RP1xYdEy"
+uri = "file://artifacts/travel-site/public/images/hero.png"
+type = "image"
+title = "Cinematic coastal golden hour"
+
+[[generated]]
+id = "ofAL-SdNHKK1HfL9b-ksi"
+uri = "file://artifacts/travel-site/public/images/dest-tokyo.png"
+type = "image"
+title = "Moody neon city street"
+
+[[generated]]
+id = "lB6hFDkANVBGLVdGLywXn"
+uri = "file://artifacts/travel-site/public/images/dest-amalfi.png"
+type = "image"
+title = "Sun-drenched Mediterranean villa"
+
+[[generated]]
+id = "3DMUNz_TFKa5tFQqclkml"
+uri = "file://artifacts/travel-site/public/images/dest-patagonia.png"
+type = "image"
+title = "Misty mountain peaks"
+
+[[generated]]
+id = "QmSkjUoxOMLJtK7nRPYLc"
+uri = "file://artifacts/travel-site/public/images/dest-sahara.png"
+type = "image"
+title = "Desert dunes golden hour"
+
+[[generated]]
+id = "Ilu2e1zXD9qPU9B-USdMX"
+uri = "file://artifacts/travel-site/public/images/dest-angkor.png"
+type = "image"
+title = "Ancient stone ruins jungle"
+
+[[generated]]
+id = "KY4sDac7MpM95nxS4y218"
+uri = "file://artifacts/travel-site/public/images/dest-swiss.png"
+type = "image"
+title = "Cozy alpine cabin snow"
+
+[[generated]]
+id = "YTDMapAiZAYvBRzmwr2bj"
+uri = "file://artifacts/travel-site/public/images/dest-marrakech.png"
+type = "image"
+title = "Vibrant spice market"
+
+[[generated]]
+id = "e22cT30yh94snuTg4CCC2"
+uri = "file://artifacts/travel-site/public/images/story.png"
+type = "image"
+title = "Traveler overlooking valley"
+
+[[generated]]
+id = "aeIfqI-QMBX2Wuidu5zal"
+uri = "file://artifacts/travel-site/public/images/dest-serengeti.png"
+type = "image"
+title = "Luxury safari tent"
