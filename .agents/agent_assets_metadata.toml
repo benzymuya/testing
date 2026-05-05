@@ -60,3 +60,51 @@ id = "aeIfqI-QMBX2Wuidu5zal"
 uri = "file://artifacts/travel-site/public/images/dest-serengeti.png"
 type = "image"
 title = "Luxury safari tent"
+
+[[generated]]
+id = "M6FFM940YAfwd-Utq-evV"
+uri = "file://artifacts/travel-site/public/images/hero-kaaba.png"
+type = "image"
+title = "Kaaba at night with crowd"
+
+[[generated]]
+id = "oUAQVTZh3Wj4qOCJ23QNR"
+uri = "file://artifacts/travel-site/public/images/makkah-aerial.png"
+type = "image"
+title = "Masjidil Haram aerial golden hour"
+
+[[generated]]
+id = "HSyZCszZKQowPXqa10X2p"
+uri = "file://artifacts/travel-site/public/images/nabawi-dusk.png"
+type = "image"
+title = "Masjid Nabawi at dusk"
+
+[[generated]]
+id = "vdWCJLn8wEXm3Yrtifzow"
+uri = "file://artifacts/travel-site/public/images/jabal-nur.png"
+type = "image"
+title = "Jabal Nur mountain"
+
+[[generated]]
+id = "b5Bon0yDUjEWYRaP9Fzof"
+uri = "file://artifacts/travel-site/public/images/tawaf.png"
+type = "image"
+title = "Pilgrims doing tawaf"
+
+[[generated]]
+id = "TZ1GQcFJkeja9mpC7EWrX"
+uri = "file://artifacts/travel-site/public/images/raudhah.png"
+type = "image"
+title = "Raudhah interior"
+
+[[generated]]
+id = "Dt5Se39a6SnySsDMKVpo1"
+uri = "file://artifacts/travel-site/public/images/jabal-rahmah.png"
+type = "image"
+title = "Jabal Rahmah sunset"
+
+[[generated]]
+id = "0GK7dOXEobrn63bLYKBaB"
+uri = "file://artifacts/travel-site/public/images/happy-pilgrims.png"
+type = "image"
+title = "Happy pilgrims in ihram"

@@ -4,7 +4,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
-import Destinations from "@/pages/destinations";
+import Paket from "@/pages/paket";
+import Tentang from "@/pages/tentang";
 
 const queryClient = new QueryClient();
 
@@ -12,7 +13,8 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/destinations" component={Destinations} />
+      <Route path="/paket" component={Paket} />
+      <Route path="/tentang" component={Tentang} />
       <Route component={NotFound} />
     </Switch>
   );
