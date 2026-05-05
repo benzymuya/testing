@@ -8,6 +8,7 @@ import { Card, CardFooter } from "@/components/ui/card";
 import paket16Hari from "@assets/image_1778004684230.png";
 import paket9Hari from "@assets/image_1778004693113.png";
 import paket12Hari from "@assets/image_1778004700930.png";
+import dalwaLogo from "@assets/dalwa_1778004125175.jpg";
 
 export default function Home() {
   const containerVariants = {
@@ -73,7 +74,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center pt-20 overflow-hidden">
+      <section className="relative h-screen flex items-center justify-center pt-24 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/hero-kaaba.png"
@@ -91,7 +92,12 @@ export default function Home() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="max-w-3xl mx-auto text-center flex flex-col items-center"
           >
-            <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary border border-primary/30 text-sm font-medium tracking-widest uppercase mb-6 backdrop-blur-sm">
+            <img
+              src={dalwaLogo}
+              alt="Dalwa Tours & Travel"
+              className="h-28 md:h-36 w-auto object-contain mb-6 drop-shadow-2xl"
+            />
+            <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-white/90 border border-white/20 text-sm font-medium tracking-widest uppercase mb-6 backdrop-blur-sm">
               Biro Perjalanan Haji & Umroh Resmi | Umroh | Haji | Ticketing | Transport | Hotel | Holiday
             </span>
             <h1 className="font-serif text-5xl md:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
