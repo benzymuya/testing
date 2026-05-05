@@ -74,7 +74,7 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center pt-24 overflow-hidden">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/hero-kaaba.png"
@@ -90,13 +90,15 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="max-w-3xl mx-auto text-center flex flex-col items-center"
+            className="max-w-3xl mx-auto text-center flex flex-col items-center pt-28"
           >
-            <img
-              src={dalwaLogo}
-              alt="Dalwa Tours & Travel"
-              className="h-28 md:h-36 w-auto object-contain mb-6 drop-shadow-2xl"
-            />
+            <div className="bg-white rounded-2xl px-8 py-4 mb-8 shadow-2xl inline-flex items-center justify-center">
+              <img
+                src={dalwaLogo}
+                alt="Dalwa Tours & Travel"
+                className="h-20 md:h-28 w-auto object-contain"
+              />
+            </div>
             <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-white/90 border border-white/20 text-sm font-medium tracking-widest uppercase mb-6 backdrop-blur-sm">
               Biro Perjalanan Haji & Umroh Resmi | Umroh | Haji | Ticketing | Transport | Hotel | Holiday
             </span>
