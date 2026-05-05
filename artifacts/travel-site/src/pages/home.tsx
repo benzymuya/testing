@@ -276,6 +276,55 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Bank Account Section */}
+      <section className="py-16 bg-background">
+        <div className="container mx-auto px-4 max-w-3xl">
+          <div className="text-center mb-10">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Informasi Pembayaran</h2>
+            <p className="text-muted-foreground">Lakukan pembayaran DP atau pelunasan ke rekening berikut</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+            {/* BSI */}
+            <div className="border border-border rounded-2xl p-6 bg-card hover:border-primary/50 transition-colors">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <span className="text-primary font-bold text-sm">BSI</span>
+                </div>
+                <div>
+                  <div className="text-xs text-muted-foreground">Bank Syariah Indonesia</div>
+                  <div className="font-bold text-lg tracking-widest text-foreground">714 505050 7</div>
+                </div>
+              </div>
+              <div className="text-sm text-muted-foreground">a.n. <span className="font-semibold text-foreground">Dalwa Barokah Hasaniyah</span></div>
+            </div>
+
+            {/* Mandiri */}
+            <div className="border border-border rounded-2xl p-6 bg-card hover:border-primary/50 transition-colors">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <span className="text-primary font-bold text-xs">MND</span>
+                </div>
+                <div>
+                  <div className="text-xs text-muted-foreground">Bank Mandiri</div>
+                  <div className="font-bold text-lg tracking-widest text-foreground">144 000 016 016 5</div>
+                </div>
+              </div>
+              <div className="text-sm text-muted-foreground">a.n. <span className="font-semibold text-foreground">Dalwa Barokah Hasaniyah</span></div>
+            </div>
+          </div>
+
+          {/* Warning */}
+          <div className="flex items-start gap-3 bg-red-50 border border-red-200 rounded-2xl p-5">
+            <span className="text-red-500 text-xl shrink-0 mt-0.5">!</span>
+            <p className="text-sm text-red-700 leading-relaxed">
+              <span className="font-bold">Pastikan pembayaran hanya ditransfer ke rekening atas nama Dalwa Barokah Hasaniyah.</span>{" "}
+              Pembayaran yang dilakukan ke rekening selain yang tertera di atas bukan tanggung jawab kami.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Banner */}
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-primary z-0" />

@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Facebook, Instagram, Twitter, MapPin, Mail, MessageCircle } from "lucide-react";
+import { Instagram, Youtube, MapPin, Mail, MessageCircle } from "lucide-react";
 import dalwaLogo from "@assets/dalwa_1778004125175.jpg";
 import { Button } from "@/components/ui/button";
 
@@ -54,14 +54,11 @@ export function Footer() {
             </div>
 
             <div className="flex items-center gap-4 mt-2">
-              <a href="#" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="Facebook">
-                <Facebook className="w-4 h-4" />
-              </a>
-              <a href="#" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="Instagram">
+              <a href="https://www.instagram.com/dalwa.travel?igsh=YzljYTk1ODg3Zg==" target="_blank" rel="noreferrer" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="Instagram">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href="#" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="Twitter">
-                <Twitter className="w-4 h-4" />
+              <a href="https://youtube.com/@dalwatravel?si=ILECDnADJ_o2wqwl" target="_blank" rel="noreferrer" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="YouTube">
+                <Youtube className="w-4 h-4" />
               </a>
             </div>
           </div>
