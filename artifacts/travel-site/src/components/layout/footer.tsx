@@ -1,5 +1,7 @@
 import { Link } from "wouter";
-import { Facebook, Instagram, Twitter, MapPin, Phone, Mail } from "lucide-react";
+import { Facebook, Instagram, Twitter, MapPin, Mail, MessageCircle } from "lucide-react";
+import dalwaLogo from "@assets/dalwa_1778004125175.jpg";
+import { Button } from "@/components/ui/button";
 
 export function Footer() {
   return (
@@ -9,11 +11,10 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2">
-              <span className="font-serif text-2xl font-bold tracking-tight text-primary">
-                Dalwa<span className="text-foreground">Travel</span>
-              </span>
+              <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-[50px] w-auto object-contain" />
             </Link>
-            <p className="text-muted-foreground text-sm leading-relaxed">
+            <p className="text-primary text-sm font-semibold mt-1">Umroh | Haji | Ticketing | Transport | Hotel | Holiday</p>
+            <p className="text-muted-foreground text-sm leading-relaxed mt-2">
               Penyelenggara Perjalanan Ibadah Umroh dan Haji Khusus resmi yang telah dipercaya mendampingi ribuan jamaah ke Tanah Suci.
             </p>
             <div className="mt-2 text-sm font-semibold text-foreground/90 p-3 bg-secondary/30 rounded-lg inline-block w-fit">
@@ -54,15 +55,21 @@ export function Footer() {
                 <span>Jl. Jend. Sudirman No. Kav 21, Kuningan, Jakarta Selatan, DKI Jakarta 12920</span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-primary shrink-0" />
-                <span>+62 811-2233-4455</span>
-              </li>
-              <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
                 <span>info@dalwatravel.co.id</span>
               </li>
             </ul>
-            <div className="flex items-center gap-4 mt-4">
+            
+            <div className="mt-2">
+              <Button asChild className="w-full bg-green-600 hover:bg-green-700 text-white">
+                <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                  <MessageCircle className="w-4 h-4 mr-2" />
+                  Chat WhatsApp
+                </a>
+              </Button>
+            </div>
+
+            <div className="flex items-center gap-4 mt-2">
               <a href="#" className="p-2 bg-secondary/50 rounded-full hover:bg-primary hover:text-primary-foreground transition-colors" aria-label="Facebook">
                 <Facebook className="w-4 h-4" />
               </a>
@@ -77,7 +84,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-border/50 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Dalwa Travel. Hak Cipta Dilindungi.</p>
+          <p>© {new Date().getFullYear()} Dalwa Tours & Travel. Hak Cipta Dilindungi.</p>
           <div className="flex items-center gap-6">
             <Link href="/" className="hover:text-primary transition-colors">Syarat & Ketentuan</Link>
             <Link href="/" className="hover:text-primary transition-colors">Kebijakan Privasi</Link>

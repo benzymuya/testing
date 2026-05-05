@@ -41,7 +41,7 @@ export default function Tentang() {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <span className="text-primary font-medium tracking-widest uppercase mb-4 block">Tentang Dalwa Travel</span>
+            <span className="text-primary font-medium tracking-widest uppercase mb-4 block">Tentang Dalwa Tours & Travel</span>
             <h1 className="font-serif text-4xl md:text-6xl font-bold mb-6">Mendampingi <span className="text-primary italic">Perjalanan Suci</span> Anda Sejak 2008</h1>
           </motion.div>
         </div>
@@ -61,10 +61,10 @@ export default function Tentang() {
                 <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">Kisah Perjalanan Kami</h2>
                 <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                   <p>
-                    Dalwa Travel didirikan pada tahun 2008 berawal dari sebuah niat tulus untuk memfasilitasi umat Islam di Indonesia dalam menunaikan ibadah Umroh dan Haji dengan nyaman, aman, dan sesuai sunnah.
+                    Dalwa Tours & Travel didirikan pada tahun 2008 berawal dari sebuah niat tulus untuk memfasilitasi umat Islam di Indonesia dalam menunaikan ibadah Umroh dan Haji dengan nyaman, aman, dan sesuai sunnah.
                   </p>
                   <p>
-                    Berawal dari melayani jamaah di tingkat lokal, Alhamdulillah atas izin Allah SWT dan kepercayaan jamaah, Dalwa Travel terus berkembang dan kini telah melayani puluhan ribu jamaah dari seluruh pelosok Nusantara.
+                    Berawal dari melayani jamaah di tingkat lokal, Alhamdulillah atas izin Allah SWT dan kepercayaan jamaah, Dalwa Tours & Travel terus berkembang dan kini telah melayani puluhan ribu jamaah dari seluruh pelosok Nusantara.
                   </p>
                   <p>
                     Kami meyakini bahwa perjalanan ibadah ke Tanah Suci bukan sekadar perjalanan fisik, melainkan perjalanan spiritual yang sangat personal. Oleh karena itu, kami berkomitmen untuk selalu hadir memberikan pelayanan terbaik dan bimbingan ibadah yang komprehensif.
@@ -139,7 +139,7 @@ export default function Tentang() {
             </div>
             <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">Legalitas & Sertifikasi Resmi</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              Dalwa Travel merupakan Biro Perjalanan Wisata (BPW) yang telah terdaftar resmi dan memiliki izin sebagai Penyelenggara Perjalanan Ibadah Umrah (PPIU) dan Penyelenggara Ibadah Haji Khusus (PIHK) dari Kementerian Agama Republik Indonesia.
+              Dalwa Tours & Travel merupakan Biro Perjalanan Wisata (BPW) yang telah terdaftar resmi dan memiliki izin sebagai Penyelenggara Perjalanan Ibadah Umrah (PPIU) dan Penyelenggara Ibadah Haji Khusus (PIHK) dari Kementerian Agama Republik Indonesia.
             </p>
             <div className="flex flex-col md:flex-row justify-center gap-4 text-left">
               <div className="bg-background px-6 py-4 rounded-xl border border-border">

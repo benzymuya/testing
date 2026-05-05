@@ -87,7 +87,7 @@ export default function Home() {
     {
       name: "Bpk. H. Ahmad Fauzi",
       role: "Jamaah Umroh Plus 2023",
-      text: "Alhamdulillah pelayanan Dalwa Travel sangat memuaskan. Muthawwifnya sabar dan berilmu, hotelnya sangat dekat dengan masjid. Sangat direkomendasikan.",
+      text: "Alhamdulillah pelayanan Dalwa Tours & Travel sangat memuaskan. Muthawwifnya sabar dan berilmu, hotelnya sangat dekat dengan masjid. Sangat direkomendasikan.",
     },
     {
       name: "Ibu Hj. Siti Aisyah",
@@ -97,7 +97,7 @@ export default function Home() {
     {
       name: "Bpk. Budi Santoso",
       role: "Jamaah Umroh Reguler 2023",
-      text: "Pertama kali umroh bersama keluarga, Dalwa Travel mengurus semuanya dengan profesional. Mulai dari visa hingga kepulangan berjalan lancar.",
+      text: "Pertama kali umroh bersama keluarga, Dalwa Tours & Travel mengurus semuanya dengan profesional. Mulai dari visa hingga kepulangan berjalan lancar.",
     },
   ];
 
@@ -125,7 +125,7 @@ export default function Home() {
             className="max-w-3xl mx-auto text-center flex flex-col items-center"
           >
             <span className="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary border border-primary/30 text-sm font-medium tracking-widest uppercase mb-6 backdrop-blur-sm">
-              Biro Perjalanan Haji & Umroh Resmi
+              Biro Perjalanan Haji & Umroh Resmi | Umroh | Haji | Ticketing | Transport | Hotel | Holiday
             </span>
             <h1 className="font-serif text-5xl md:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
               Perjalanan Suci, <br className="hidden md:block" />
@@ -150,7 +150,7 @@ export default function Home() {
       <section className="py-24 bg-card">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Mengapa Memilih Dalwa Travel?</h2>
+            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Mengapa Memilih Dalwa Tours & Travel?</h2>
             <p className="text-muted-foreground text-lg">Komitmen kami adalah menjadi pelayan tamu Allah yang amanah dan profesional.</p>
           </div>
           
@@ -290,7 +290,7 @@ export default function Home() {
             <div className="w-full lg:w-1/2 lg:pl-8">
               <h2 className="font-serif text-3xl md:text-5xl font-bold mb-6 leading-tight">Bersama Meraih <br /><span className="text-primary italic">Mabrur</span></h2>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                Dalwa Travel memahami bahwa ibadah ke Tanah Suci adalah perjalanan hati dan impian setiap Muslim. Oleh karena itu, kami memberikan perhatian khusus pada setiap detail perjalanan Anda.
+                Dalwa Tours & Travel memahami bahwa ibadah ke Tanah Suci adalah perjalanan hati dan impian setiap Muslim. Oleh karena itu, kami memberikan perhatian khusus pada setiap detail perjalanan Anda.
               </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 Didampingi oleh pembimbing ibadah (muthawwif) yang berilmu dan berpengalaman, kami memastikan setiap rangkaian ibadah Anda sesuai dengan sunnah, sehingga memberikan ketenangan dan kekhusyukan dalam beribadah.
@@ -322,7 +322,7 @@ export default function Home() {
       <section className="py-24 bg-card border-y border-border/50">
         <div className="container mx-auto px-4 text-center max-w-3xl mx-auto mb-16">
           <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Kisah Jamaah Kami</h2>
-          <p className="text-muted-foreground text-lg">Mendengar langsung pengalaman berharga dari para tamu Allah yang telah mempercayakan perjalanannya bersama Dalwa Travel.</p>
+          <p className="text-muted-foreground text-lg">Mendengar langsung pengalaman berharga dari para tamu Allah yang telah mempercayakan perjalanannya bersama Dalwa Tours & Travel.</p>
         </div>
         
         <div className="container mx-auto px-4">

@@ -1,8 +1,9 @@
 import { Link } from "wouter";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import dalwaLogo from "@assets/dalwa_1778004125175.jpg";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -18,9 +19,7 @@ export function Navbar() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2 group">
-            <span className="font-serif text-2xl font-bold tracking-tight text-primary group-hover:text-primary/90 transition-colors">
-              Dalwa<span className="text-foreground">Travel</span>
-            </span>
+            <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-[50px] w-auto object-contain" />
           </Link>
 
           {/* Desktop Navigation */}
@@ -37,12 +36,11 @@ export function Navbar() {
               ))}
             </div>
             <div className="flex items-center gap-4">
-              <a href="tel:+6281122334455" className="flex items-center gap-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
-                <Phone className="w-4 h-4" />
-                <span>+62 811-2233-4455</span>
-              </a>
-              <Button data-testid="button-nav-contact">
-                Hubungi Kami
+              <Button data-testid="button-nav-contact" asChild className="bg-green-600 hover:bg-green-700 text-white">
+                <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                  <MessageCircle className="w-4 h-4 mr-2" />
+                  Chat WhatsApp
+                </a>
               </Button>
             </div>
           </div>
@@ -77,12 +75,11 @@ export function Navbar() {
             </Link>
           ))}
           <div className="pt-4 flex flex-col gap-4">
-            <a href="tel:+6281122334455" className="flex items-center gap-2 text-base font-medium text-foreground/80">
-              <Phone className="w-5 h-5" />
-              <span>+62 811-2233-4455</span>
-            </a>
-            <Button className="w-full" data-testid="button-mobile-nav-contact">
-              Hubungi Kami
+            <Button className="w-full bg-green-600 hover:bg-green-700 text-white" asChild data-testid="button-mobile-nav-contact">
+              <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                <MessageCircle className="w-4 h-4 mr-2" />
+                Chat WhatsApp
+              </a>
             </Button>
           </div>
         </div>
