@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
-import { Award, ShieldCheck, Users, Clock, Star, MapPin, CheckCircle2, MessageCircle } from "lucide-react";
+import { Award, Clock, CheckCircle2, MessageCircle, MapPin, Star } from "lucide-react";
 import { Card, CardFooter } from "@/components/ui/card";
 import paket16Hari from "@assets/image_1778004684230.png";
 import paket9Hari from "@assets/image_1778004693113.png";
@@ -27,19 +27,9 @@ export default function Home() {
 
   const trustPillars = [
     {
-      icon: <ShieldCheck className="w-10 h-10 text-primary" />,
-      title: "Izin Resmi Kemenag",
-      description: "Terdaftar resmi sebagai PPIU & PIHK di Kementerian Agama RI.",
-    },
-    {
       icon: <Award className="w-10 h-10 text-primary" />,
       title: "Pengalaman 15+ Tahun",
       description: "Telah melayani jamaah sejak 2008 dengan standar pelayanan bintang 5.",
-    },
-    {
-      icon: <Users className="w-10 h-10 text-primary" />,
-      title: "10.000+ Jamaah",
-      description: "Alhamdulillah dipercaya mendampingi puluhan ribu tamu Allah.",
     },
     {
       icon: <Clock className="w-10 h-10 text-primary" />,
@@ -77,23 +67,6 @@ export default function Home() {
     { name: "Jabal Rahmah", location: "Arafat", image: "/images/jabal-rahmah.png" },
   ];
 
-  const testimonials = [
-    {
-      name: "Bpk. H. Ahmad Fauzi",
-      role: "Jamaah Umroh Plus 2023",
-      text: "Alhamdulillah pelayanan Dalwa Tours & Travel sangat memuaskan. Muthawwifnya sabar dan berilmu, hotelnya sangat dekat dengan masjid. Sangat direkomendasikan.",
-    },
-    {
-      name: "Ibu Hj. Siti Aisyah",
-      role: "Jamaah Haji Khusus 2022",
-      text: "Perjalanan Haji yang nyaman dan khusyuk. Fasilitas tenda di Arafah dan Mina sangat baik. Pendampingan dokter juga membuat kami merasa aman.",
-    },
-    {
-      name: "Bpk. Budi Santoso",
-      role: "Jamaah Umroh Reguler 2023",
-      text: "Pertama kali umroh bersama keluarga, Dalwa Tours & Travel mengurus semuanya dengan profesional. Mulai dari visa hingga kepulangan berjalan lancar.",
-    },
-  ];
 
   return (
     <div className="min-h-screen bg-background">
@@ -291,33 +264,6 @@ export default function Home() {
                 <Link href="/tentang">Pelajari Tentang Kami</Link>
               </Button>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-24 bg-card border-y border-border/50">
-        <div className="container mx-auto px-4 text-center max-w-3xl mx-auto mb-16">
-          <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Kisah Jamaah Kami</h2>
-          <p className="text-muted-foreground text-lg">Mendengar langsung pengalaman berharga dari para tamu Allah yang telah mempercayakan perjalanannya bersama Dalwa Tours & Travel.</p>
-        </div>
-        
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {testimonials.map((testi, i) => (
-              <div key={i} className="bg-background p-8 rounded-2xl border border-border relative">
-                <div className="flex gap-1 mb-6">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <Star key={star} className="w-5 h-5 fill-primary text-primary" />
-                  ))}
-                </div>
-                <p className="text-lg italic text-foreground/90 mb-8 leading-relaxed">"{testi.text}"</p>
-                <div>
-                  <div className="font-bold text-lg">{testi.name}</div>
-                  <div className="text-sm text-primary">{testi.role}</div>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

@@ -130,31 +130,6 @@ export default function Tentang() {
         </div>
       </section>
 
-      {/* Legalitas Section */}
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto bg-secondary/30 border border-border rounded-3xl p-8 md:p-12 text-center">
-            <div className="w-20 h-20 bg-background rounded-full flex items-center justify-center mx-auto mb-8 border border-border shadow-sm">
-              <ShieldCheck className="w-10 h-10 text-primary" />
-            </div>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">Legalitas & Sertifikasi Resmi</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              Dalwa Tours & Travel merupakan Biro Perjalanan Wisata (BPW) yang telah terdaftar resmi dan memiliki izin sebagai Penyelenggara Perjalanan Ibadah Umrah (PPIU) dan Penyelenggara Ibadah Haji Khusus (PIHK) dari Kementerian Agama Republik Indonesia.
-            </p>
-            <div className="flex flex-col md:flex-row justify-center gap-4 text-left">
-              <div className="bg-background px-6 py-4 rounded-xl border border-border">
-                <div className="text-sm text-muted-foreground mb-1">Izin PPIU (Umroh)</div>
-                <div className="font-bold text-lg text-primary">No. D/123/2022</div>
-              </div>
-              <div className="bg-background px-6 py-4 rounded-xl border border-border">
-                <div className="text-sm text-muted-foreground mb-1">Izin PIHK (Haji)</div>
-                <div className="font-bold text-lg text-primary">No. D/456/2022</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <Footer />
     </div>
   );

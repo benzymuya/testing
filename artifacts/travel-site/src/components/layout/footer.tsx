@@ -7,42 +7,26 @@ export function Footer() {
   return (
     <footer className="bg-card border-t border-border/50 pt-16 pb-8">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2">
-              <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-[50px] w-auto object-contain" />
+              <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-14 w-auto object-contain" />
             </Link>
             <p className="text-primary text-sm font-semibold mt-1">Umroh | Haji | Ticketing | Transport | Hotel | Holiday</p>
             <p className="text-muted-foreground text-sm leading-relaxed mt-2">
               Penyelenggara Perjalanan Ibadah Umroh dan Haji Khusus resmi yang telah dipercaya mendampingi ribuan jamaah ke Tanah Suci.
             </p>
-            <div className="mt-2 text-sm font-semibold text-foreground/90 p-3 bg-secondary/30 rounded-lg inline-block w-fit">
-              Izin Kemenag RI No: D/123/2022
-            </div>
-          </div>
-
-          {/* Links */}
-          <div className="flex flex-col gap-4">
-            <h3 className="font-serif font-bold text-lg">Layanan Kami</h3>
-            <ul className="flex flex-col gap-3 text-sm text-muted-foreground">
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Umroh Reguler</Link></li>
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Umroh Plus Madinah</Link></li>
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Haji Khusus</Link></li>
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Haji Furoda</Link></li>
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Badal Umroh</Link></li>
-            </ul>
           </div>
 
           {/* Company */}
           <div className="flex flex-col gap-4">
             <h3 className="font-serif font-bold text-lg">Perusahaan</h3>
             <ul className="flex flex-col gap-3 text-sm text-muted-foreground">
+              <li><Link href="/" className="hover:text-primary transition-colors">Beranda</Link></li>
+              <li><Link href="/paket" className="hover:text-primary transition-colors">Paket Perjalanan</Link></li>
               <li><Link href="/tentang" className="hover:text-primary transition-colors">Tentang Kami</Link></li>
-              <li><Link href="/tentang" className="hover:text-primary transition-colors">Legalitas</Link></li>
               <li><Link href="/tentang" className="hover:text-primary transition-colors">Tim Kami</Link></li>
-              <li><Link href="/tentang" className="hover:text-primary transition-colors">Galeri Jamaah</Link></li>
-              <li><Link href="/tentang" className="hover:text-primary transition-colors">Testimoni</Link></li>
             </ul>
           </div>
 
@@ -52,7 +36,7 @@ export function Footer() {
             <ul className="flex flex-col gap-4 text-sm text-muted-foreground">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>Jl. Jend. Sudirman No. Kav 21, Kuningan, Jakarta Selatan, DKI Jakarta 12920</span>
+                <span>Jl. Raya Raci No. 51, Panumbuan, Raci, Kec. Bangil, Pasuruan, Jawa Timur 67153</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
