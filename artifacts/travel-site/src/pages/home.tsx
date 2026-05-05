@@ -29,8 +29,8 @@ export default function Home() {
   const trustPillars = [
     {
       icon: <Award className="w-10 h-10 text-primary" />,
-      title: "Pengalaman 15+ Tahun",
-      description: "Telah melayani jamaah sejak 2008 dengan standar pelayanan bintang 5.",
+      title: "Pengalaman 10+ Tahun",
+      description: "Telah melayani jamaah sejak 2014 dengan standar pelayanan bintang 5.",
     },
     {
       icon: <Clock className="w-10 h-10 text-primary" />,

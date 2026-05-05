@@ -23,7 +23,7 @@ export default function Tentang() {
     {
       icon: <History className="w-8 h-8 text-primary" />,
       title: "Berpengalaman",
-      description: "Lebih dari 15 tahun mendampingi puluhan ribu jamaah ke Tanah Suci."
+      description: "Lebih dari 10 tahun mendampingi puluhan ribu jamaah ke Tanah Suci."
     }
   ];
 
@@ -42,7 +42,7 @@ export default function Tentang() {
             className="text-center"
           >
             <span className="text-primary font-medium tracking-widest uppercase mb-4 block">Tentang Dalwa Tours & Travel</span>
-            <h1 className="font-serif text-4xl md:text-6xl font-bold mb-6">Mendampingi <span className="text-primary italic">Perjalanan Suci</span> Anda Sejak 2008</h1>
+            <h1 className="font-serif text-4xl md:text-6xl font-bold mb-6">Mendampingi <span className="text-primary italic">Perjalanan Suci</span> Anda Sejak 2014</h1>
           </motion.div>
         </div>
       </section>
@@ -61,7 +61,7 @@ export default function Tentang() {
                 <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">Kisah Perjalanan Kami</h2>
                 <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                   <p>
-                    Dalwa Tours & Travel didirikan pada tahun 2008 berawal dari sebuah niat tulus untuk memfasilitasi umat Islam di Indonesia dalam menunaikan ibadah Umroh dan Haji dengan nyaman, aman, dan sesuai sunnah.
+                    Dalwa Tours & Travel didirikan pada tahun 2014 berawal dari sebuah niat tulus untuk memfasilitasi umat Islam di Indonesia dalam menunaikan ibadah Umroh dan Haji dengan nyaman, aman, dan sesuai sunnah.
                   </p>
                   <p>
                     Berawal dari melayani jamaah di tingkat lokal, Alhamdulillah atas izin Allah SWT dan kepercayaan jamaah, Dalwa Tours & Travel terus berkembang dan kini telah melayani puluhan ribu jamaah dari seluruh pelosok Nusantara.
@@ -84,7 +84,7 @@ export default function Tentang() {
                 <div className="space-y-4">
                   <img src="/images/happy-pilgrims.png" alt="Jamaah" className="w-full aspect-square object-cover rounded-2xl" />
                   <div className="bg-card p-6 rounded-2xl border border-border">
-                    <div className="text-4xl font-bold text-primary mb-2">15+</div>
+                    <div className="text-4xl font-bold text-primary mb-2">10+</div>
                     <div className="text-muted-foreground font-medium">Tahun Pengalaman</div>
                   </div>
                 </div>
