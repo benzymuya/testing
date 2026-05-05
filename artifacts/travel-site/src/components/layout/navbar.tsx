@@ -18,8 +18,8 @@ export function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border/50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
-          <Link href="/" className="flex items-center gap-2 group">
-            <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-[50px] w-auto object-contain" />
+          <Link href="/" className="flex items-center group">
+            <img src={dalwaLogo} alt="Dalwa Tours & Travel" className="h-14 w-auto object-contain rounded-sm" />
           </Link>
 
           {/* Desktop Navigation */}

@@ -3,8 +3,11 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
-import { Award, ShieldCheck, Users, Clock, Star, MapPin, CheckCircle2 } from "lucide-react";
-import { Card, CardContent, CardFooter } from "@/components/ui/card";
+import { Award, ShieldCheck, Users, Clock, Star, MapPin, CheckCircle2, MessageCircle } from "lucide-react";
+import { Card, CardFooter } from "@/components/ui/card";
+import paket16Hari from "@assets/image_1778004684230.png";
+import paket9Hari from "@assets/image_1778004693113.png";
+import paket12Hari from "@assets/image_1778004700930.png";
 
 export default function Home() {
   const containerVariants = {
@@ -47,31 +50,22 @@ export default function Home() {
 
   const packages = [
     {
-      title: "Umroh Reguler",
-      duration: "9 Hari",
-      price: "Rp 28.500.000",
-      hotelMakkah: "Swissôtel Al Maqam (5★)",
-      hotelMadinah: "Pullman Zamzam (5★)",
-      highlights: ["Penerbangan Direct", "Kereta Cepat Haramain", "City Tour Makkah/Madinah", "Muthawwif Berpengalaman"],
-      popular: false,
+      title: "Umroh Hebat 16 Hari",
+      date: "10 Juli 2026",
+      price: "Rp 27,5 JT",
+      image: paket16Hari,
     },
     {
-      title: "Umroh Plus Madinah",
-      duration: "12 Hari",
-      price: "Rp 34.000.000",
-      hotelMakkah: "Fairmont Makkah (5★)",
-      hotelMadinah: "Anwar Al Madinah (5★)",
-      highlights: ["Durasi Lebih Lama", "Kereta Cepat Haramain", "Ziarah Tambahan", "Kajian Eksklusif"],
-      popular: true,
+      title: "Umroh Hebat 9 Hari",
+      date: "12 Juli 2026",
+      price: "Rp 22,5 JT",
+      image: paket9Hari,
     },
     {
-      title: "Haji Khusus",
-      duration: "25 Hari",
-      price: "Mulai $12,500",
-      hotelMakkah: "Raffles Makkah (5★)",
-      hotelMadinah: "Dar Al Taqwa (5★)",
-      highlights: ["Maktab VIP", "Tenda AC Arafah & Mina", "Dokter Pendamping", "Konsumsi Menu Nusantara"],
-      popular: false,
+      title: "Umroh Hebat 12 Hari",
+      date: "11 - 22 Juli 2026",
+      price: "Mulai 24 JT-an",
+      image: paket12Hari,
     },
   ];
 
@@ -138,8 +132,11 @@ export default function Home() {
               <Button size="lg" className="text-lg h-14 px-8" asChild data-testid="button-hero-packages">
                 <Link href="/paket">Lihat Paket Kami</Link>
               </Button>
-              <Button size="lg" variant="outline" className="text-lg h-14 px-8 bg-black/20 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm" asChild data-testid="button-hero-consult">
-                <a href="https://wa.me/6281122334455" target="_blank" rel="noreferrer">Konsultasi Gratis</a>
+              <Button size="lg" className="text-lg h-14 px-8 bg-green-600 hover:bg-green-700 text-white" asChild data-testid="button-hero-whatsapp">
+                <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                  <MessageCircle className="w-5 h-5 mr-2" />
+                  Chat WhatsApp
+                </a>
               </Button>
             </div>
           </motion.div>
@@ -187,59 +184,39 @@ export default function Home() {
             </Button>
           </div>
 
+          {/* DP Info Banner */}
+          <div className="mb-10 flex items-center justify-center gap-3 bg-primary/10 border border-primary/30 rounded-2xl py-4 px-6">
+            <CheckCircle2 className="w-6 h-6 text-primary shrink-0" />
+            <p className="text-base font-semibold text-foreground">
+              Daftar sekarang cukup dengan <span className="text-primary">DP mulai Rp 3 - 5 Juta</span> — kursi terbatas!
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {packages.map((pkg, index) => (
-              <Card key={index} className={`flex flex-col overflow-hidden relative ${pkg.popular ? 'border-primary shadow-lg shadow-primary/10' : ''}`}>
-                {pkg.popular && (
-                  <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-xs font-bold px-3 py-1 rounded-bl-lg z-10">
-                    PALING DIMINATI
+              <motion.div key={index} variants={itemVariants}>
+                <Card className="flex flex-col overflow-hidden border border-border hover:border-primary/50 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 group">
+                  <div className="overflow-hidden">
+                    <img
+                      src={pkg.image}
+                      alt={pkg.title}
+                      className="w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
                   </div>
-                )}
-                <div className="p-6 pb-0">
-                  <h3 className="font-serif text-2xl font-bold mb-2">{pkg.title}</h3>
-                  <div className="flex items-center gap-2 text-muted-foreground mb-6">
-                    <Clock className="w-4 h-4" />
-                    <span>{pkg.duration}</span>
-                  </div>
-                  <div className="mb-6">
-                    <div className="text-sm text-muted-foreground mb-1">Mulai dari</div>
-                    <div className="text-3xl font-bold text-primary">{pkg.price}</div>
-                  </div>
-                </div>
-                
-                <CardContent className="flex-1 border-t border-border/50 pt-6">
-                  <div className="mb-6 space-y-4">
-                    <div className="flex items-start gap-3">
-                      <MapPin className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" />
-                      <div>
-                        <div className="text-sm text-muted-foreground">Hotel Makkah</div>
-                        <div className="font-medium">{pkg.hotelMakkah}</div>
-                      </div>
+                  <CardFooter className="p-4 flex flex-col gap-3">
+                    <div className="w-full flex items-center justify-between text-sm text-muted-foreground">
+                      <span className="font-semibold text-foreground">{pkg.price}</span>
+                      <span>{pkg.date}</span>
                     </div>
-                    <div className="flex items-start gap-3">
-                      <MapPin className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" />
-                      <div>
-                        <div className="text-sm text-muted-foreground">Hotel Madinah</div>
-                        <div className="font-medium">{pkg.hotelMadinah}</div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <ul className="space-y-3">
-                    {pkg.highlights.map((highlight, i) => (
-                      <li key={i} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
-                        <span className="text-sm">{highlight}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </CardContent>
-                <CardFooter className="pt-6">
-                  <Button className="w-full" asChild data-testid={`button-package-${index}`}>
-                    <Link href={`/paket?type=${pkg.title}`}>Detail Paket</Link>
-                  </Button>
-                </CardFooter>
-              </Card>
+                    <Button className="w-full bg-green-600 hover:bg-green-700 text-white" asChild data-testid={`button-package-${index}`}>
+                      <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                        <MessageCircle className="w-4 h-4 mr-2" />
+                        Pesan via WhatsApp
+                      </a>
+                    </Button>
+                  </CardFooter>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -357,8 +334,8 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button size="lg" variant="secondary" className="text-lg h-14 px-8 text-primary bg-white hover:bg-white/90" data-testid="button-cta-whatsapp">
-              <a href="https://wa.me/6281122334455" className="flex items-center">
-                <MapPin className="w-5 h-5 mr-2" />
+              <a href="https://wa.me/6285162778681" className="flex items-center">
+                <MessageCircle className="w-5 h-5 mr-2" />
                 Hubungi via WhatsApp
               </a>
             </Button>

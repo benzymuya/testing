@@ -206,7 +206,7 @@ export default function Paket() {
                   </CardContent>
                   <CardFooter className="pt-6 mt-auto">
                     <Button className="w-full" asChild data-testid={`button-detail-${pkg.id}`}>
-                      <a href="https://wa.me/6281122334455" target="_blank" rel="noreferrer">Pesan Sekarang</a>
+                      <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">Pesan Sekarang</a>
                     </Button>
                   </CardFooter>
                 </Card>
