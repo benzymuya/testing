@@ -9,6 +9,8 @@ import paket16Hari from "@assets/image_1778004684230.png";
 import paket9Hari from "@assets/image_1778004693113.png";
 import paket12Hari from "@assets/image_1778004700930.png";
 import dalwaLogo from "@assets/dalwa_1778004125175.jpg";
+import izinResmi from "@assets/image_1778038566146.png";
+import testimoniVideo from "@assets/Testimoni_dalwa_travel_1778039508016.mp4";
 
 export default function Home() {
   const containerVariants = {
@@ -269,6 +271,43 @@ export default function Home() {
                 <Link href="/tentang">Pelajari Tentang Kami</Link>
               </Button>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Izin Resmi Section */}
+      <section className="py-16 bg-card">
+        <div className="container mx-auto px-4 max-w-3xl">
+          <div className="text-center mb-8">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Legalitas & Izin Resmi</h2>
+            <p className="text-muted-foreground">Dalwa Tours & Travel terdaftar dan beroperasi secara resmi sesuai regulasi pemerintah</p>
+          </div>
+          <div className="flex justify-center">
+            <img
+              src={izinResmi}
+              alt="Izin Resmi Penyelenggara Umroh Dalwa Tours & Travel"
+              className="w-full max-w-lg rounded-2xl shadow-lg border border-border"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Testimoni Video Section */}
+      <section className="py-16 bg-background">
+        <div className="container mx-auto px-4 max-w-3xl">
+          <div className="text-center mb-8">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Testimoni Jamaah Dalwa</h2>
+            <p className="text-muted-foreground">Pengalaman nyata para jamaah yang telah berangkat bersama Dalwa Tours & Travel</p>
+          </div>
+          <div className="rounded-2xl overflow-hidden shadow-lg border border-border">
+            <video
+              src={testimoniVideo}
+              controls
+              className="w-full"
+              preload="metadata"
+            >
+              Browser Anda tidak mendukung pemutaran video.
+            </video>
           </div>
         </div>
       </section>
