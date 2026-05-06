@@ -155,14 +155,9 @@ export default function Home() {
       {/* Packages Section */}
       <section className="py-24 bg-background">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
-            <div className="max-w-2xl">
-              <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Paket Pilihan Kami</h2>
-              <p className="text-muted-foreground text-lg">Pilih paket perjalanan ibadah yang sesuai dengan kebutuhan Anda. Tersedia jadwal keberangkatan setiap bulan.</p>
-            </div>
-            <Button variant="outline" asChild data-testid="button-view-all-packages">
-              <Link href="/paket">Lihat Semua Paket</Link>
-            </Button>
+          <div className="mb-16 max-w-2xl">
+            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-4">Paket Pilihan Kami</h2>
+            <p className="text-muted-foreground text-lg">Pilih paket perjalanan ibadah yang sesuai dengan kebutuhan Anda. Tersedia jadwal keberangkatan setiap bulan.</p>
           </div>
 
           {/* DP Info Banner */}
