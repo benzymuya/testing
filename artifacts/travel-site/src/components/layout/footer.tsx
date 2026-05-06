@@ -24,7 +24,6 @@ export function Footer() {
             <h3 className="font-serif font-bold text-lg">Perusahaan</h3>
             <ul className="flex flex-col gap-3 text-sm text-muted-foreground">
               <li><Link href="/" className="hover:text-primary transition-colors">Beranda</Link></li>
-              <li><Link href="/paket" className="hover:text-primary transition-colors">Paket Perjalanan</Link></li>
               <li><Link href="/tentang" className="hover:text-primary transition-colors">Tentang Kami</Link></li>
               <li><Link href="/tentang" className="hover:text-primary transition-colors">Tim Kami</Link></li>
             </ul>
