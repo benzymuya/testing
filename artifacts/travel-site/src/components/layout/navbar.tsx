@@ -9,8 +9,10 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { href: "/", label: "Beranda" },
-    { href: "/tentang", label: "Tentang Kami" },
+    { href: "/", label: "Beranda", external: false },
+    { href: "/tentang", label: "Tentang Kami", external: false },
+    { href: "/profil-pesantren", label: "Profil Pesantren", external: false },
+    { href: "https://dalwaberita.com/category/pondok-pesantren/", label: "Berita Dalwa", external: true },
   ];
 
   return (
@@ -25,13 +27,25 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-8">
             <div className="flex gap-6">
               {navLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
-                >
-                  {link.label}
-                </Link>
+                link.external ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                )
               ))}
             </div>
             <div className="flex items-center gap-4">
@@ -64,14 +78,27 @@ export function Navbar() {
       >
         <div className="container mx-auto px-4 flex flex-col gap-4">
           {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              onClick={() => setIsOpen(false)}
-              className="text-base font-medium text-foreground/80 hover:text-primary transition-colors py-2 border-b border-border/50"
-            >
-              {link.label}
-            </Link>
+            link.external ? (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setIsOpen(false)}
+                className="text-base font-medium text-foreground/80 hover:text-primary transition-colors py-2 border-b border-border/50"
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setIsOpen(false)}
+                className="text-base font-medium text-foreground/80 hover:text-primary transition-colors py-2 border-b border-border/50"
+              >
+                {link.label}
+              </Link>
+            )
           ))}
           <div className="pt-4 flex flex-col gap-4">
             <Button className="w-full bg-green-600 hover:bg-green-700 text-white" asChild data-testid="button-mobile-nav-contact">

@@ -6,6 +6,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Paket from "@/pages/paket";
 import Tentang from "@/pages/tentang";
+import ProfilPesantren from "@/pages/profil-pesantren";
 
 const queryClient = new QueryClient();
 
@@ -15,6 +16,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/paket" component={Paket} />
       <Route path="/tentang" component={Tentang} />
+      <Route path="/profil-pesantren" component={ProfilPesantren} />
       <Route component={NotFound} />
     </Switch>
   );
