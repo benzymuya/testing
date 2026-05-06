@@ -2,6 +2,10 @@ import { motion } from "framer-motion";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { BookOpen, Users, Building2, GraduationCap } from "lucide-react";
+import akademikKelas from "@assets/iaidalwagelar-2_1778041142181.jpg";
+import akademikWisuda from "@assets/DSC03516-1600x800-1_1778041142183.webp";
+import akademikSantri1 from "@assets/untitled-2-1600x800-1-ragshxwxqzfdygypm2z7y7l3rd78pb43jjs24ug_1778041142184.webp";
+import akademikSantri2 from "@assets/IMG_8525.jpg_1_1778041142185.jpeg";
 
 export default function ProfilPesantren() {
   const visi = [
@@ -65,6 +69,46 @@ export default function ProfilPesantren() {
                 <div className="mb-3 p-3 bg-primary/10 rounded-full">{s.icon}</div>
                 <div className="font-serif text-2xl font-bold text-primary mb-1">{s.value}</div>
                 <div className="text-sm text-muted-foreground">{s.label}</div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Program Akademik Gallery */}
+      <section className="py-16 px-4 bg-background">
+        <div className="container mx-auto max-w-4xl">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-10"
+          >
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Program Akademik S1 – S3</h2>
+            <p className="text-muted-foreground">Institut Agama Islam Darullughah Wadda'wah (IAI Dalwa) dengan jenjang pendidikan tinggi S1, S2, dan S3</p>
+          </motion.div>
+
+          <div className="grid grid-cols-2 md:grid-cols-2 gap-4">
+            {[
+              { src: akademikWisuda, alt: "Wisuda mahasiswa IAI Dalwa" },
+              { src: akademikSantri1, alt: "Santri program akademik Dalwa" },
+              { src: akademikKelas, alt: "Kegiatan perkuliahan IAI Dalwa" },
+              { src: akademikSantri2, alt: "Santri program studi Dalwa" },
+            ].map((img, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.95 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1, duration: 0.5 }}
+                className="overflow-hidden rounded-2xl border border-border shadow-sm aspect-video"
+              >
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
               </motion.div>
             ))}
           </div>
