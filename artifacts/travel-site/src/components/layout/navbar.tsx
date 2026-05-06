@@ -10,7 +10,6 @@ export function Navbar() {
 
   const navLinks = [
     { href: "/", label: "Beranda" },
-    { href: "/paket", label: "Paket" },
     { href: "/tentang", label: "Tentang Kami" },
   ];
 

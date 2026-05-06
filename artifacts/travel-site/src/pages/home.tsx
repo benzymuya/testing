@@ -37,6 +37,11 @@ export default function Home() {
       title: "Dukungan 24/7",
       description: "Tim support dan muthawwif stand-by 24 jam selama di Tanah Suci.",
     },
+    {
+      icon: <Star className="w-10 h-10 text-primary" />,
+      title: "Dibimbing Asatidz Pondok Dalwa",
+      description: "Pengurusan dan pelayanan jamaah langsung ditangani oleh para asatidz Pondok Pesantren Dalwa yang berpengalaman dan berilmu.",
+    },
   ];
 
   const packages = [
@@ -134,7 +139,7 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+            className="grid grid-cols-1 md:grid-cols-3 gap-8"
           >
             {trustPillars.map((pillar, index) => (
               <motion.div key={index} variants={itemVariants} className="flex flex-col items-center text-center p-6 rounded-2xl bg-background border border-border hover:border-primary/50 transition-colors group">
