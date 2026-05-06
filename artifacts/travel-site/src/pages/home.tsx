@@ -402,9 +402,6 @@ export default function Home() {
                 Hubungi via WhatsApp
               </a>
             </Button>
-            <Button size="lg" variant="outline" className="text-lg h-14 px-8 border-white text-white hover:bg-white/10 hover:text-white" asChild data-testid="button-cta-packages">
-              <Link href="/paket">Lihat Jadwal Terdekat</Link>
-            </Button>
           </div>
         </div>
       </section>
