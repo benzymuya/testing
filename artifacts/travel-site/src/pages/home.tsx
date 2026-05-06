@@ -109,10 +109,7 @@ export default function Home() {
             <p className="text-lg md:text-xl text-white/90 mb-10 max-w-2xl leading-relaxed drop-shadow-md">
               Kami berkomitmen memberikan pelayanan sepenuh hati untuk mengantarkan Anda menuju Baitullah dengan nyaman, aman, dan khusyuk.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-              <Button size="lg" className="text-lg h-14 px-8" asChild data-testid="button-hero-packages">
-                <Link href="/paket">Lihat Paket Kami</Link>
-              </Button>
+            <div className="flex justify-center">
               <Button size="lg" className="text-lg h-14 px-8 bg-green-600 hover:bg-green-700 text-white" asChild data-testid="button-hero-whatsapp">
                 <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
                   <MessageCircle className="w-5 h-5 mr-2" />
