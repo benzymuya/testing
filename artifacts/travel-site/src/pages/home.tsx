@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
-import { Award, Clock, CheckCircle2, MessageCircle, MapPin, Star } from "lucide-react";
+import { Award, Clock, CheckCircle2, MessageCircle, MapPin, Star, Plane, Users } from "lucide-react";
 import { Card, CardFooter } from "@/components/ui/card";
 import paket16Hari from "@assets/image_1778004684230.png";
 import paket9Hari from "@assets/image_1778004693113.png";
@@ -321,6 +321,69 @@ export default function Home() {
               <span className="font-bold">Pastikan pembayaran hanya ditransfer ke rekening atas nama Dalwa Barokah Hasaniyah.</span>{" "}
               Pembayaran yang dilakukan ke rekening selain yang tertera di atas bukan tanggung jawab kami.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Departure Meeting Point */}
+      <section className="py-16 bg-secondary/30">
+        <div className="container mx-auto px-4 max-w-3xl">
+          <div className="text-center mb-8">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Titik Kumpul Keberangkatan</h2>
+            <p className="text-muted-foreground">Lokasi jamaah berkumpul sebelum keberangkatan bersama</p>
+          </div>
+
+          <div className="bg-card border border-border rounded-2xl overflow-hidden shadow-sm">
+            {/* Header strip */}
+            <div className="bg-primary px-6 py-4 flex items-center gap-3">
+              <Plane className="w-6 h-6 text-primary-foreground" />
+              <span className="text-primary-foreground font-bold text-lg tracking-wide">Bandara Soekarno-Hatta — CGK</span>
+            </div>
+
+            <div className="p-6 flex flex-col gap-5">
+              {/* Location detail */}
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+                  <MapPin className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="font-semibold text-foreground mb-1">Lokasi</div>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    Bandara Internasional Soekarno-Hatta (CGK), Tangerang, Banten<br />
+                    <span className="text-xs text-primary font-medium">(Terminal keberangkatan akan dikonfirmasi sesuai jadwal penerbangan)</span>
+                  </p>
+                </div>
+              </div>
+
+              {/* Team standby */}
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+                  <Users className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="font-semibold text-foreground mb-1">Tim Dalwa Siap Menyambut</div>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    Tim Dalwa Tours & Travel akan standby di lokasi untuk menyambut serta mengarahkan seluruh jamaah yang akan berangkat. Anda tidak perlu khawatir — kami akan memastikan keberangkatan berjalan lancar dan tertib.
+                  </p>
+                </div>
+              </div>
+
+              {/* CTA WhatsApp for info */}
+              <div className="bg-primary/5 border border-primary/20 rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4 mt-2">
+                <p className="text-sm text-muted-foreground flex-1">
+                  Butuh informasi detail titik kumpul atau konfirmasi jadwal keberangkatan?
+                </p>
+                <a
+                  href="https://wa.me/6285162778681"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="shrink-0 flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  Tanya via WhatsApp
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
