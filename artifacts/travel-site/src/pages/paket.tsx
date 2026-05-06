@@ -224,7 +224,7 @@ export default function Paket() {
             Tim konsultan kami siap membantu Anda memilih paket yang paling sesuai dengan kebutuhan dan anggaran Anda. Konsultasi gratis tanpa biaya.
           </p>
           <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90" asChild>
-            <a href="https://wa.me/6281122334455" target="_blank" rel="noreferrer">Hubungi Konsultan Kami</a>
+            <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">Hubungi Konsultan Kami</a>
           </Button>
         </div>
       </section>
