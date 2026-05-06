@@ -46,6 +46,13 @@ export default function Home() {
     },
   ];
 
+  const fasilitas = [
+    "Harga All In",
+    "Hotel Akses Jalan Kaki",
+    "Maskapai Indigo",
+    "Perlengkapan (sesuai paket)",
+  ];
+
   const packages = [
     {
       title: "Umroh Hebat 16 Hari",
@@ -183,13 +190,27 @@ export default function Home() {
                       className="w-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
+                  <div className="px-4 pt-4 pb-2">
+                    <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
+                      {fasilitas.map((f, i) => (
+                        <div key={i} className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-primary shrink-0" />
+                          <span>{f}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
                   <CardFooter className="p-4 flex flex-col gap-3">
                     <div className="w-full flex items-center justify-between text-sm text-muted-foreground">
                       <span className="font-semibold text-foreground">{pkg.price}</span>
                       <span>{pkg.date}</span>
                     </div>
                     <Button className="w-full bg-green-600 hover:bg-green-700 text-white" asChild data-testid={`button-package-${index}`}>
-                      <a href="https://wa.me/6285162778681" target="_blank" rel="noreferrer">
+                      <a
+                        href={`https://wa.me/6285162778681?text=${encodeURIComponent(`Assalamu'alaikum Dalwa Tours & Travel, saya ingin mendaftar paket *${pkg.title}* (${pkg.date}). Mohon informasi lebih lanjut. Terima kasih.`)}`}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
                         <MessageCircle className="w-4 h-4 mr-2" />
                         Pesan via WhatsApp
                       </a>
